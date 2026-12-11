@@ -97,3 +97,11 @@ npm test
 ```
 
 The plugin requires bb 0.40+ and plugin SDK 0.4.8+.
+
+## More bb plugins from ai-ecoverse
+
+- [bb-unfurl](https://github.com/ai-ecoverse/bb-unfurl) turns links in chat into rich previews (OpenGraph, Twitter Card, oEmbed), with Merge/Close quick actions on pull request cards.
+- [bb-preservere](https://github.com/ai-ecoverse/bb-preservere) switches a thread to the next model in your preference chain when a content filter stops it.
+- [bb-boat](https://github.com/ai-ecoverse/bb-boat) runs bb threads on boat.dev sandboxes (a machine provider).
+- [bb-droid](https://github.com/ai-ecoverse/bb-droid) adds Factory's droid CLI as a coding-agent provider.
+- [bb-gh-copilot](https://github.com/ai-ecoverse/bb-gh-copilot) adds GitHub Copilot CLI as a coding-agent provider.

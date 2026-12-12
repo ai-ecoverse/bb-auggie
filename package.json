@@ -60,7 +60,7 @@
     "better-sqlite3": "^13.0.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "hono": "^4.11.9",
+    "hono": "^5.0.0",
     "sonner": "^2.0.0",
     "tailwind-merge": "^3.4.0",
     "typescript": "^7.0.0",

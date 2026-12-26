@@ -1,19 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>ai-ecoverse/slicc-shared-web"],
-  "packageRules": [
-    {
-      "description": "Pinned to the SDK the released bb ships. A person bumps it when a stable bb ships a newer one.",
-      "matchPackageNames": ["@get-bb/plugin-sdk"],
-      "automerge": false,
-      "draftPR": true
-    },
-    {
-      "description": "hono 5 is held until the plugin SDK allows it as a peer dependency.",
-      "matchPackageNames": ["hono"],
-      "matchUpdateTypes": ["major"],
-      "automerge": false,
-      "draftPR": true
-    }
+  "extends": [
+    "github>ai-ecoverse/slicc-shared-web",
+    "github>ai-ecoverse/.github:bb-plugins"
   ]
 }

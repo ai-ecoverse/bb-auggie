@@ -1,5 +1,7 @@
 # bb-auggie
 
+![A magnifying glass turns a small paper bird into a huge one](https://raw.githubusercontent.com/ai-ecoverse/bb-auggie/main/docs/hero.webp)
+
 Adds Augment Code's Auggie CLI to [bb](https://getbb.app) as an ACP coding-agent provider.
 
 After installation, **Auggie** appears in bb as provider **`acp-auggie`**.
